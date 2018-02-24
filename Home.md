@@ -11,14 +11,7 @@
 1. 注册[github账号](https://github.com/)
 2. 下载[github客户端](https://desktop.github.com/)
 
-# 如何进行翻译
-## 如何Fork
-1. 用你的账号登录github
-2. 访问Solidity中文[github仓库地址](https://github.com/etherchina/solidity-doc-cn)
-3. 点击右上角的Fork按钮，如下图
-![](https://github.com/bobjiang/solidity-doc-cn/blob/develop/images/1519475407800.jpg)
-4. Fork成功后会跳转到你自己的仓库，如下图
-![](https://github.com/bobjiang/solidity-doc-cn/blob/develop/images/21519475494388.jpg)
+[[https://github.com/etherchina/solidity-doc-cn/wiki/%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E7%BF%BB%E8%AF%91]]
 
 ## github desktop准备
 1. 点击Github Desktop -> Preference，用你的github账号登录客户端
