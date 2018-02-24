@@ -6,3 +6,5 @@
 2. 发布前的开发中版本，可以[点此查看](https://github.com/etherchina/solidity-doc-cn)
 3. 你自己仓库中的版本，例如[这里](https://github.com/bobjiang/solidity-doc-cn)
 4. 本地文件，存储在您的本机。
+
+具体如何进行翻译工作，可以参考右侧栏的文档
